@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: hsl(0, 0%, 95%);
+  font-family: 'Lexend Deca', sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 100px;
+  min-height: 80vh;
+  border-radius: 5px;
+  max-width: 700px;
+  margin: 50px auto;
+  color: hsl(0, 0%, 95%);
+}
+
+.sedan {
+  background-color: hsl(31, 77%, 52%);
+  flex: 1;
+  padding: 30px;
+  min-height: 60vh;
+}
+
+h1 {
+  margin: 20px 0 30px;
+  font-family: 'Big Shoulders', sans-serif;
+}
+
+p {
+  color: hsla(0, 0%, 100%, 0.75);
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+.sed-btn {
+  background-color: hsl(0, 0%, 95%);
+  color: hsl(31, 77%, 52%);
+  border-radius: 40px;
+  padding: 10px 20px;
+  display: inline-block;
+  font-size: 14px;
+  margin-top: 30px;
+  border: none;
+}
+
+.suv {
+  background-color: hsl(184, 100%, 22%);
+  flex: 1;
+  padding: 30px;
+  min-height: 60vh;
+}
+
+.suv-btn {
+  background-color: hsl(0, 0%, 95%);
+  color: hsl(184, 100%, 22%);
+  text-align: center;
+  border-radius: 40px;
+  padding: 10px 20px;
+  display: inline-block;
+  font-size: 14px;
+  margin-top: 30px;
+  border: none;
+}
+
+.luxury {
+  background-color: hsl(179, 100%, 13%);
+  flex: 1;
+  padding: 30px;
+  min-height: 60vh;
+}
+
+.lux-btn {
+  background-color: hsl(0, 0%, 95%);
+  color: hsl(179, 100%, 13%);
+  text-align: center;
+  border-radius: 40px;
+  padding: 10px 20px;
+  display: inline-block;
+  font-size: 14px;
+  margin-top: 30px;
+  border: none;
+}
